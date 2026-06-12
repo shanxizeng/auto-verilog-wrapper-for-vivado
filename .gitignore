@@ -1,0 +1,7 @@
+*.sv
+*.tcl
+*.log
+*.jou
+*.str
+/.Xil
+/vivado_prj
